@@ -187,4 +187,4 @@ pytest tests/
 - **Héctor Uriel Taño Fernández**
 - Estudiante de Análisis de Sistemas | Desarrollador Python
 - GitHub: [@urhiel-tao](https://github.com/urhiel-tao)
-- Email: [urhieltatao@gmail.com](mailto:urhieltatao@gmail.com)
+- Email: [urielht46@gmail.com](mailto:urielht46@gmail.com)
